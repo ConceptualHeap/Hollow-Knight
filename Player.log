@@ -1,0 +1,181 @@
+Mono path[0] = 'D:/Games/Hollow-Knight/hollow_knight_Data/Managed'
+Mono config path = 'D:/Games/Hollow-Knight/MonoBleedingEdge/etc'
+Initialize engine version: 2020.2.2f1 (068178b99f32)
+[Subsystems] Discovering subsystems at path D:/Games/Hollow-Knight/hollow_knight_Data/UnitySubsystems
+GfxDevice: creating device client; threaded=1
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: NVIDIA GeForce RTX 3050 (ID=0x2584)
+    Vendor:   
+    VRAM:     6002 MB
+    Driver:   32.0.15.9571
+Begin MonoManager ReloadAssembly
+- Completed reload, in  0.090 seconds
+OnLevelWasLoaded was found on GameMap
+This message has been deprecated and will be removed in a later version of Unity.
+Add a delegate to SceneManager.sceneLoaded instead to get notifications after scene loading has completed
+
+OnLevelWasLoaded was found on PlayMakerUnity2d
+This message has been deprecated and will be removed in a later version of Unity.
+Add a delegate to SceneManager.sceneLoaded instead to get notifications after scene loading has completed
+
+D3D11 device created for Microsoft Media Foundation video decoding.
+<RI> Initializing input.
+<RI> Input initialized.
+<RI> Initialized touch support.
+The class named 'ConfigManager' is abstract. The script class can't be abstract!
+
+UnloadTime: 0.857900 ms
+Graphics tier changed to High
+
+Steam initializing
+
+Steam logged in as Player
+
+Selected online subsystem SteamOnlineSubsystem
+
+Discovered supported languages: DE, EN, ES, FR, IT, JA, KO, PT, RU, ZH
+
+Unloading 5 Unused Serialized files (Serialized files now loaded: 0)
+Loaded saved language code 'EN'
+
+Restored language code 'EN'
+
+
+Unloading 47 unused Assets to reduce memory usage. Loaded Objects now: 3814.
+Total: 1.706400 ms (FindLiveObjects: 0.212700 ms CreateObjectMapping: 0.088500 ms MarkObjects: 1.375900 ms  DeleteObjects: 0.028800 ms)
+
+GameVersionData must be instantiated using the ScriptableObject.CreateInstance method instead of new GameVersionData.
+
+Steam stats received.
+
+A scripted object (probably BlurManager?) has a different serialization layout when loading. (Read 40 bytes but expected 48 bytes)
+Did you #ifdef UNITY_EDITOR a section of your serialized properties in any of your scripts?
+
+A scripted object (probably LightBlurredBackground?) has a different serialization layout when loading. (Read 60 bytes but expected 64 bytes)
+Did you #ifdef UNITY_EDITOR a section of your serialized properties in any of your scripts?
+
+The file 'D:/Games/Hollow-Knight/hollow_knight_Data/level1' is corrupted! Remove it and launch unity again!
+[Position out of bounds!]
+
+Crash!!!
+SymInit: Symbol-SearchPath: '.;D:\Games\Hollow-Knight;D:\Games\Hollow-Knight;C:\WINDOWS;C:\WINDOWS\system32;SRV*C:\websymbols*http://msdl.microsoft.com/download/symbols;', symOptions: 534, UserName: 'rajat'
+OS-Version: 10.0.0
+D:\Games\Hollow-Knight\hollow_knight.exe:hollow_knight.exe (00007FF70D840000), size: 675840 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 2020.2.2.33144
+C:\WINDOWS\SYSTEM32\ntdll.dll:ntdll.dll (00007FFCC45E0000), size: 2519040 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7920
+C:\WINDOWS\System32\KERNEL32.DLL:KERNEL32.DLL (00007FFCC2D00000), size: 823296 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7920
+C:\WINDOWS\System32\KERNELBASE.dll:KERNELBASE.dll (00007FFCC0F70000), size: 4132864 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7920
+D:\Games\Hollow-Knight\UnityPlayer.dll:UnityPlayer.dll (00007FFC3EC10000), size: 29126656 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 2020.2.2.33144
+C:\WINDOWS\System32\USER32.dll:USER32.dll (00007FFCC36A0000), size: 1855488 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7920
+C:\WINDOWS\System32\win32u.dll:win32u.dll (00007FFCC2350000), size: 159744 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.8036
+C:\WINDOWS\System32\GDI32.dll:GDI32.dll (00007FFCC3D30000), size: 176128 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.8036
+C:\WINDOWS\System32\gdi32full.dll:gdi32full.dll (00007FFCC1370000), size: 1224704 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.8036
+C:\WINDOWS\System32\msvcp_win.dll:msvcp_win.dll (00007FFCC22A0000), size: 667648 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7623
+C:\WINDOWS\System32\ucrtbase.dll:ucrtbase.dll (00007FFCC1F20000), size: 1355776 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7623
+C:\WINDOWS\System32\ole32.dll:ole32.dll (00007FFCC3B90000), size: 1658880 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7920
+C:\WINDOWS\System32\combase.dll:combase.dll (00007FFCC3030000), size: 3678208 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7920
+C:\WINDOWS\SYSTEM32\VERSION.dll:VERSION.dll (00007FFCBB770000), size: 45056 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.1150
+C:\WINDOWS\System32\msvcrt.dll:msvcrt.dll (00007FFCC2AF0000), size: 692224 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 7.0.26100.7623
+C:\WINDOWS\System32\RPCRT4.dll:RPCRT4.dll (00007FFCC3870000), size: 1146880 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.8036
+C:\WINDOWS\System32\SHLWAPI.dll:SHLWAPI.dll (00007FFCC34C0000), size: 421888 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7920
+C:\WINDOWS\System32\Windows.Storage.dll:Windows.Storage.dll (00007FFCC1620000), size: 8798208 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.8036
+C:\WINDOWS\System32\advapi32.dll:advapi32.dll (00007FFCC2F40000), size: 765952 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7920
+C:\WINDOWS\System32\sechost.dll:sechost.dll (00007FFCC2DD0000), size: 684032 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7920
+C:\WINDOWS\System32\SETUPAPI.dll:SETUPAPI.dll (00007FFCC4080000), size: 4747264 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7920
+C:\WINDOWS\System32\SHELL32.dll:SHELL32.dll (00007FFCC2380000), size: 7729152 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7920
+C:\WINDOWS\System32\wintypes.dll:wintypes.dll (00007FFCC2130000), size: 1482752 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7920
+C:\WINDOWS\System32\OLEAUT32.dll:OLEAUT32.dll (00007FFCC3A20000), size: 880640 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7920
+C:\WINDOWS\System32\IMM32.dll:IMM32.dll (00007FFCC3F70000), size: 200704 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7309
+C:\WINDOWS\SYSTEM32\WINMM.dll:WINMM.dll (00007FFCB38C0000), size: 217088 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7309
+C:\WINDOWS\SYSTEM32\OPENGL32.dll:OPENGL32.dll (00007FFC8A9B0000), size: 1105920 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7920
+C:\WINDOWS\System32\CRYPT32.dll:CRYPT32.dll (00007FFCC14A0000), size: 1536000 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7309
+C:\WINDOWS\SYSTEM32\WINHTTP.dll:WINHTTP.dll (00007FFCBACA0000), size: 1208320 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7920
+C:\WINDOWS\System32\WS2_32.dll:WS2_32.dll (00007FFCC3FB0000), size: 475136 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7623
+C:\WINDOWS\SYSTEM32\HID.DLL:HID.DLL (00007FFCBF290000), size: 61440 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.1150
+C:\WINDOWS\SYSTEM32\bcrypt.dll:bcrypt.dll (00007FFCC0DB0000), size: 172032 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7623
+C:\WINDOWS\SYSTEM32\GLU32.dll:GLU32.dll (00007FFCBDC70000), size: 184320 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.1150
+C:\WINDOWS\SYSTEM32\dxcore.dll:dxcore.dll (00007FFCBEA20000), size: 274432 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7920
+C:\WINDOWS\SYSTEM32\kernel.appcore.dll:kernel.appcore.dll (00007FFCBFC10000), size: 110592 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7920
+C:\WINDOWS\System32\bcryptPrimitives.dll:bcryptPrimitives.dll (00007FFCC0EC0000), size: 675840 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7623
+C:\WINDOWS\system32\uxtheme.dll:uxtheme.dll (00007FFCBE900000), size: 696320 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7920
+C:\WINDOWS\System32\shcore.dll:shcore.dll (00007FFCC33C0000), size: 1011712 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7920
+C:\WINDOWS\SYSTEM32\profapi.dll:profapi.dll (00007FFCC0DE0000), size: 167936 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7309
+D:\Games\Hollow-Knight\MonoBleedingEdge\EmbedRuntime\mono-2.0-bdwgc.dll:mono-2.0-bdwgc.dll (00007FFC60CD0000), size: 7790592 (result: 0), SymType: '-deferred-', PDB: ''
+C:\WINDOWS\System32\PSAPI.DLL:PSAPI.DLL (00007FFCC4590000), size: 32768 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.1
+C:\WINDOWS\System32\MSCTF.dll:MSCTF.dll (00007FFCC2BA0000), size: 1429504 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7920
+C:\WINDOWS\SYSTEM32\d3d11.dll:d3d11.dll (00007FFCBD3C0000), size: 2502656 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7920
+C:\WINDOWS\SYSTEM32\dxgi.dll:dxgi.dll (00007FFCBEA70000), size: 1302528 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7920
+C:\WINDOWS\SYSTEM32\powrprof.dll:powrprof.dll (00007FFCC0B70000), size: 385024 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.3912
+C:\WINDOWS\SYSTEM32\UMPDC.dll:UMPDC.dll (00007FFCC0B50000), size: 81920 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7019
+C:\WINDOWS\SYSTEM32\directxdatabasehelper.dll:directxdatabasehelper.dll (00007FFCBBF00000), size: 393216 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7920
+C:\WINDOWS\SYSTEM32\cfgmgr32.dll:cfgmgr32.dll (00007FFCC0AA0000), size: 356352 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7309
+C:\WINDOWS\System32\DriverStore\FileRepository\nvmdi.inf_amd64_1551c2629382d9e1\nvldumdx.dll:nvldumdx.dll (00007FFCBADD0000), size: 802816 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 32.0.15.9571
+C:\WINDOWS\SYSTEM32\msasn1.dll:msasn1.dll (00007FFCC05C0000), size: 77824 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7623
+C:\WINDOWS\SYSTEM32\cryptnet.dll:cryptnet.dll (00007FFCBAC60000), size: 241664 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7309
+C:\WINDOWS\SYSTEM32\cryptbase.dll:cryptbase.dll (00007FFCC03C0000), size: 49152 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7623
+C:\WINDOWS\SYSTEM32\wldp.dll:wldp.dll (00007FFCC0460000), size: 425984 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7920
+C:\WINDOWS\SYSTEM32\drvstore.dll:drvstore.dll (00007FFCBAAE0000), size: 1540096 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7920
+C:\WINDOWS\SYSTEM32\devobj.dll:devobj.dll (00007FFCC0A70000), size: 184320 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.1150
+C:\WINDOWS\System32\wintrust.dll:wintrust.dll (00007FFCC1E90000), size: 528384 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.8036
+C:\WINDOWS\System32\imagehlp.dll:imagehlp.dll (00007FFCC3000000), size: 131072 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.4202
+C:\WINDOWS\SYSTEM32\CRYPTSP.dll:CRYPTSP.dll (00007FFCC0560000), size: 110592 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7705
+C:\WINDOWS\system32\rsaenh.dll:rsaenh.dll (00007FFCBFB70000), size: 233472 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7705
+C:\WINDOWS\System32\DriverStore\FileRepository\nvmdi.inf_amd64_1551c2629382d9e1\nvgpucomp64.dll:nvgpucomp64.dll (00007FFCB4F00000), size: 83193856 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 32.0.15.9571
+C:\WINDOWS\System32\DriverStore\FileRepository\nvmdi.inf_amd64_1551c2629382d9e1\Display.NvContainer\NvMessageBus.dll:NvMessageBus.dll (00007FFCA2D70000), size: 3551232 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 3.15.3538.9611
+C:\WINDOWS\System32\DriverStore\FileRepository\nvmdi.inf_amd64_1551c2629382d9e1\NvMemMapStoragex.dll:NvMemMapStoragex.dll (00007FFCB35B0000), size: 1290240 (result: 0), SymType: '-deferred-', PDB: ''
+C:\WINDOWS\System32\DriverStore\FileRepository\nvmdi.inf_amd64_1551c2629382d9e1\nvwgf2umx.dll:nvwgf2umx.dll (00007FFCAD750000), size: 87707648 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 32.0.15.9571
+C:\WINDOWS\system32\nvspcap64.dll:nvspcap64.dll (00007FFC87140000), size: 1339392 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 11.0.6.383
+C:\WINDOWS\SYSTEM32\ntmarta.dll:ntmarta.dll (00007FFCBFD30000), size: 221184 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7019
+C:\WINDOWS\System32\DriverStore\FileRepository\nvmdi.inf_amd64_1551c2629382d9e1\nvppex.dll:nvppex.dll (00007FFC58FD0000), size: 7491584 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 32.0.15.9571
+C:\WINDOWS\System32\clbcatq.dll:clbcatq.dll (00007FFCC2E80000), size: 712704 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 2001.12.10941.16384
+C:\WINDOWS\system32\wbem\wbemprox.dll:wbemprox.dll (00007FFCB48F0000), size: 73728 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7920
+C:\WINDOWS\SYSTEM32\wbemcomn.dll:wbemcomn.dll (00007FFCBA820000), size: 499712 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7920
+C:\WINDOWS\system32\wbem\wbemsvc.dll:wbemsvc.dll (00007FFCB38A0000), size: 86016 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7920
+C:\WINDOWS\system32\wbem\fastprox.dll:fastprox.dll (00007FFCB3FD0000), size: 983040 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7920
+C:\WINDOWS\SYSTEM32\amsi.dll:amsi.dll (00007FFCB30F0000), size: 118784 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7309
+C:\WINDOWS\SYSTEM32\USERENV.dll:USERENV.dll (00007FFCC0210000), size: 204800 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7920
+C:\ProgramData\Microsoft\Windows Defender\Platform\4.18.26020.6-0\MpOav.dll:MpOav.dll (00007FFCB3040000), size: 663552 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 4.18.26020.6
+C:\WINDOWS\SYSTEM32\mscms.dll:mscms.dll (00007FFCA6EE0000), size: 782336 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7920
+C:\WINDOWS\SYSTEM32\icm32.dll:icm32.dll (00007FFCBC680000), size: 299008 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.2314
+C:\WINDOWS\System32\MMDevApi.dll:MMDevApi.dll (00007FFCB3280000), size: 622592 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7920
+C:\WINDOWS\SYSTEM32\AUDIOSES.DLL:AUDIOSES.DLL (00007FFCACE90000), size: 1777664 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7920
+C:\WINDOWS\SYSTEM32\resourcepolicyclient.dll:resourcepolicyclient.dll (00007FFCBEF60000), size: 81920 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7309
+C:\WINDOWS\SYSTEM32\xinput1_3.dll:xinput1_3.dll (0000000000400000), size: 122880 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 9.18.944.0
+C:\WINDOWS\SYSTEM32\dcomp.dll:dcomp.dll (00007FFCBDCA0000), size: 2228224 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7920
+C:\WINDOWS\SYSTEM32\Microsoft.Internal.WarpPal.dll:Microsoft.Internal.WarpPal.dll (00007FFCBCA70000), size: 102400 (result: 0), SymType: '-deferred-', PDB: ''
+C:\WINDOWS\SYSTEM32\dwmapi.dll:dwmapi.dll (00007FFCBEBE0000), size: 188416 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7920
+C:\WINDOWS\SYSTEM32\textinputframework.dll:textinputframework.dll (00007FFC92D20000), size: 1343488 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7920
+D:\Games\Hollow-Knight\hollow_knight_Data\Plugins\x86_64\steam_api64.dll:steam_api64.dll (00007FFC62490000), size: 1052672 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 1.0.1.34
+C:\WINDOWS\SYSTEM32\dbghelp.dll:dbghelp.dll (00007FFCA8A00000), size: 2367488 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.5074
+C:\WINDOWS\SYSTEM32\SspiCli.dll:SspiCli.dll (00007FFCBFEB0000), size: 299008 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7920
+
+========== OUTPUTTING STACK TRACE ==================
+
+0x00007FFC3FAC26D9 (UnityPlayer) UnityMain
+0x00007FFC3FAC1D44 (UnityPlayer) UnityMain
+0x00007FFC3F38F9ED (UnityPlayer) UnityMain
+0x00007FFC3F390303 (UnityPlayer) UnityMain
+0x00007FFC3F4E9926 (UnityPlayer) UnityMain
+  ERROR: SymGetSymFromAddr64, GetLastError: 'Attempt to access invalid address.' (Address: 00007FFC3ED7E5AA)
+0x00007FFC3ED7E5AA (UnityPlayer) (function-name not available)
+0x00007FFC3F4F8F8C (UnityPlayer) UnityMain
+  ERROR: SymGetSymFromAddr64, GetLastError: 'Attempt to access invalid address.' (Address: 00007FFC3ED7E673)
+0x00007FFC3ED7E673 (UnityPlayer) (function-name not available)
+0x00007FFC3F4EEC30 (UnityPlayer) UnityMain
+0x00007FFC3F4EED39 (UnityPlayer) UnityMain
+0x00007FFC3F5031A4 (UnityPlayer) UnityMain
+0x00007FFC3F513D19 (UnityPlayer) UnityMain
+0x00007FFC3F50A22E (UnityPlayer) UnityMain
+0x00007FFC3F508779 (UnityPlayer) UnityMain
+0x00007FFC3F382638 (UnityPlayer) UnityMain
+0x00007FFC3F38315A (UnityPlayer) UnityMain
+0x00007FFC3F383458 (UnityPlayer) UnityMain
+0x00007FFC3F3834C9 (UnityPlayer) UnityMain
+0x00007FFC3F42B3D8 (UnityPlayer) UnityMain
+0x00007FFCC2D2E8D7 (KERNEL32) BaseThreadInitThunk
+0x00007FFCC466C48C (ntdll) RtlUserThreadStart
+
+========== END OF STACKTRACE ===========
+
+A crash has been intercepted by the crash handler. For call stack and other details, see the latest crash report generated in:
+ * C:/Users/rajat/AppData/Local/Temp/Team Cherry/Hollow Knight/Crashes
